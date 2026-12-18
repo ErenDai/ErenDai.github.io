@@ -1,0 +1,12 @@
+{
+  "_note": "Her oyun: App Store Apple ID -> sürüm dosyası. Bot, App Store'da canlı sürüm 6 saatten eskiyse minVersion'ı ona yükseltir (asla düşürmez).",
+  "apps": [
+    {"name": "Don't Touch Red", "appId": "6826378940", "file": "dtr-version.json"},
+    {"name": "Emberline", "appId": "6836191034", "file": "emberline-version.json"},
+    {"name": "ABYSS", "appId": "6840557573", "file": "abyss-version.json"},
+    {"name": "ECLIPSE", "appId": "6840556750", "file": "eclipse-version.json"},
+    {"name": "Last Night", "appId": "6840556818", "file": "last-night-version.json"},
+    {"name": "Pyropop", "appId": "6843476989", "file": "pyropop-version.json"},
+    {"name": "Juicy Bloom", "appId": "6847445120", "file": "juicybloom-version.json"}
+  ]
+}
